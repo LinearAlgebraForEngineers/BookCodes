@@ -1,1 +1,1 @@
-Calculate the 3d pint closest to N lines
+Calculate the 3d point closest to N lines

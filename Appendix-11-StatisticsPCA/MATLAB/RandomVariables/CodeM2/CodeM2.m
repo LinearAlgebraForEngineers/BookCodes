@@ -1,0 +1,2 @@
+mean(y)
+var(y)

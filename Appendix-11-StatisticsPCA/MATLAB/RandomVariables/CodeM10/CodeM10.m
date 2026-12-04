@@ -1,0 +1,1 @@
+corrcoef(z1,z2)
